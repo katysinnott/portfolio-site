@@ -1,0 +1,16 @@
+body {
+  background-color: maroon;
+  font-family: Georgia, "Times New Roman", serif;
+  padding: 30px;
+}
+
+
+p {
+  margin: 15px;
+}
+
+.reverse {
+  background-color: maroon;
+  color: pink;
+  padding: 10px;
+}
